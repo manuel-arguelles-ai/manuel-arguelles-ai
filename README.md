@@ -10,10 +10,13 @@
 | | |
 |---|---|
 | **Languages** | `Python` `SQL` `TypeScript` `Rust` `Go` `Dart/Flutter` `Swift` `Shell` |
-| **Data engineering** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Snowflake` `dbt` |
+| **Data engineering** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Azure Data Factory` `Microsoft Fabric` `Snowflake` `dbt` `DuckDB` |
+| **BI** | `Power BI` `DAX` `AI/BI dashboards` `Genie` |
 | **ML & modeling** | `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `neural nets (MLP)` `blending / stacking` `MLflow tracking & registry (champion/challenger)` |
-| **AI & agents** | `LangGraph` `RAG` `pgvector` `Azure AI Foundry` `Vertex AI` `Google ADK` `speech-to-text / TTS` |
-| **Cloud & platform** | `Azure` `AWS` `GCP` `Terraform` `Docker` `GitHub Actions` `FastAPI` |
+| **AI & agents** | `LangGraph` `LangChain` `LlamaIndex` `RAG` `pgvector` `MCP` `Azure AI Foundry` `Vertex AI` `Google ADK` `OpenAI` `Anthropic` `Groq` `speech-to-text / TTS` |
+| **Backend & web** | `FastAPI` `Pydantic` `Next.js` `React` `Tailwind` `Express` `Prisma` `Flutter + Firebase` `Electron` `Playwright` |
+| **Databases** | `PostgreSQL` `SQL Server` `SQLite` `Redis` |
+| **Cloud & platform** | `Azure` `AWS` `GCP` `Cloudflare` `Terraform` `Docker` `GitHub Actions` |
 
 ## Featured projects
 
