@@ -7,7 +7,12 @@
 
 ## What I work with
 
-`Python` `SQL` `Databricks` `Azure` `Unity Catalog` `PySpark` `MLflow` `LangGraph` `RAG` `pgvector` `TypeScript` `Flutter`
+| | |
+|---|---|
+| **Languages** | `Python` `SQL` `TypeScript` `Rust` `Go` `Dart/Flutter` `Swift` `Shell` |
+| **Data & ML** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `MLflow` `Snowflake` `dbt` `LightGBM` |
+| **AI & agents** | `LangGraph` `RAG` `pgvector` `Azure AI Foundry` `Vertex AI` `Google ADK` `speech-to-text / TTS` |
+| **Cloud & platform** | `Azure` `AWS` `GCP` `Terraform` `Docker` `GitHub Actions` `FastAPI` |
 
 ## Featured projects
 
