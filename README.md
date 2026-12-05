@@ -10,7 +10,8 @@
 | | |
 |---|---|
 | **Languages** | `Python` `SQL` `TypeScript` `Rust` `Go` `Dart/Flutter` `Swift` `Shell` |
-| **Data & ML** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `MLflow` `Snowflake` `dbt` `LightGBM` |
+| **Data engineering** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Snowflake` `dbt` |
+| **ML & modeling** | `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `neural nets (MLP)` `blending / stacking` `MLflow tracking & registry (champion/challenger)` |
 | **AI & agents** | `LangGraph` `RAG` `pgvector` `Azure AI Foundry` `Vertex AI` `Google ADK` `speech-to-text / TTS` |
 | **Cloud & platform** | `Azure` `AWS` `GCP` `Terraform` `Docker` `GitHub Actions` `FastAPI` |
 
