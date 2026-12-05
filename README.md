@@ -9,14 +9,17 @@
 
 | | |
 |---|---|
-| **Languages** | `Python` `SQL` `TypeScript` `Rust` `Go` `Dart/Flutter` `Swift` `Shell` |
-| **Data engineering** | `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Azure Data Factory` `Microsoft Fabric` `Snowflake` `dbt` `DuckDB` |
+| **Languages** | `Python` `SQL / T-SQL` `TypeScript` `JavaScript` `Rust` `Go` `Dart / Flutter` `Swift` `PHP` `Shell` `HCL` |
+| **Data engineering** | `Databricks` `PySpark` `Spark Structured Streaming` `Delta Lake` `Unity Catalog` `Azure Data Factory` `Microsoft Fabric` `Snowflake` `dbt` `DuckDB` `AWS Glue` |
 | **BI** | `Power BI` `DAX` `AI/BI dashboards` `Genie` |
-| **ML & modeling** | `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `neural nets (MLP)` `blending / stacking` `MLflow tracking & registry (champion/challenger)` |
-| **AI & agents** | `LangGraph` `LangChain` `LlamaIndex` `RAG` `pgvector` `MCP` `Azure AI Foundry` `Vertex AI` `Google ADK` `OpenAI` `Anthropic` `Groq` `speech-to-text / TTS` |
-| **Backend & web** | `FastAPI` `Pydantic` `Next.js` `React` `Tailwind` `Express` `Prisma` `Flutter + Firebase` `Electron` `Playwright` |
-| **Databases** | `PostgreSQL` `SQL Server` `SQLite` `Redis` |
-| **Cloud & platform** | `Azure` `AWS` `GCP` `Cloudflare` `Terraform` `Docker` `GitHub Actions` |
+| **ML & modeling** | `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `Prophet` `Optuna` `SHAP` `PyTorch` `neural nets (MLP)` `blending / stacking` `Hugging Face` |
+| **MLOps** | `MLflow tracking & registry (champion/challenger)` `Databricks Asset Bundles` `CI/CD` |
+| **AI & agents** | `LangGraph` `LangChain` `LlamaIndex` `RAG` `sentence-transformers` `pgvector` `Chroma` `MCP` `Azure AI Foundry` `Vertex AI` `Google ADK` `OpenAI` `Anthropic` `Groq` `speech-to-text / TTS` |
+| **Backend & web** | `FastAPI` `Pydantic` `SQLAlchemy` `Next.js` `React` `Vite` `Tailwind` `Express` `Prisma` `Drizzle` `Flutter + Firebase` `Riverpod` `Electron` |
+| **Databases & messaging** | `PostgreSQL` `SQL Server` `SQLite` `MongoDB` `Redis` `Supabase` `Kafka` |
+| **Cloud & platform** | `Azure` `AWS` `GCP` `Cloudflare (Pages, Workers)` `Terraform` `Docker` `Traefik` `GitHub Actions` |
+| **Quality & tooling** | `pytest` `Vitest` `Playwright` `Claude Code` `OpenClaw` |
+| **Creative & visual** | `Remotion` `HyperFrames` `GSAP` `Three.js` |
 
 ## Featured projects
 
