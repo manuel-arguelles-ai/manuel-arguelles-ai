@@ -44,6 +44,7 @@ Data & agents, measured against a known truth:
 [`retail-demand-forecasting-lakehouse`](https://github.com/manuel-arguelles-ai/retail-demand-forecasting-lakehouse) (forecasting, MASE 0.745 vs 0.986 naive) ·
 [`wind-farm-lakehouse-databricks`](https://github.com/manuel-arguelles-ai/wind-farm-lakehouse-databricks) (GenAI PDF extraction 26/26) ·
 [`gestion-bancaria-documental`](https://github.com/manuel-arguelles-ai/gestion-bancaria-documental) (agentic reconciliation with human approval) ·
+[`archflow-public`](https://github.com/manuel-arguelles-ai/archflow-public) (diagrams-as-code, Rust/WASM lint engine) ·
 [`cotizador-compras-agentico`](https://github.com/manuel-arguelles-ai/cotizador-compras-agentico) (exact optimizer + human approval) ·
 [`langgraph-hitl-demo`](https://github.com/manuel-arguelles-ai/langgraph-hitl-demo) ·
 [`data-challenges-hub-public`](https://github.com/manuel-arguelles-ai/data-challenges-hub-public)
