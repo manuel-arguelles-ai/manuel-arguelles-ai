@@ -8,15 +8,15 @@
 ## What I work with
 
 - **AI & agents** — `LangGraph` `LangChain` `LlamaIndex` `RAG` `MCP` `pgvector` `Chroma` `sentence-transformers` `Azure AI Foundry` `Vertex AI` `Google ADK` `OpenAI` `Anthropic` `Groq` `speech-to-text / TTS`
-- **ML & modeling** — `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `Prophet` `Optuna` `SHAP` `PyTorch` `neural nets (MLP)` `blending / stacking` `Hugging Face`
-- **MLOps** — `MLflow tracking & registry (champion/challenger)` `Databricks Asset Bundles` `CI/CD`
-- **Data engineering** — `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Spark Structured Streaming` `Azure Data Factory` `Microsoft Fabric` `Snowflake` `dbt` `DuckDB` `AWS Glue`
-- **Cloud & platform** — `Azure` `AWS` `GCP` `Cloudflare (Pages, Workers)` `Terraform` `Docker` `Traefik` `GitHub Actions`
-- **Languages** — `Python` `SQL / T-SQL` `TypeScript` `Rust` `Go` `JavaScript` `Dart / Flutter` `Swift` `PHP` `Shell` `HCL`
-- **Databases & messaging** — `PostgreSQL` `SQL Server` `SQLite` `MongoDB` `Redis` `Supabase` `Kafka`
-- **BI** — `Power BI` `DAX` `AI/BI dashboards` `Genie`
 - **Backend & web** — `FastAPI` `Pydantic` `SQLAlchemy` `Next.js` `React` `Vite` `Tailwind` `Express` `Prisma` `Drizzle` `Flutter + Firebase` `Riverpod` `Electron`
 - **Quality & tooling** — `pytest` `Vitest` `Playwright` `Claude Code` `OpenClaw`
+- **Cloud & platform** — `Azure` `AWS` `GCP` `Cloudflare (Pages, Workers)` `Terraform` `Docker` `Traefik` `GitHub Actions`
+- **Data engineering** — `Databricks` `PySpark` `Delta Lake` `Unity Catalog` `Spark Structured Streaming` `Azure Data Factory` `Microsoft Fabric` `Snowflake` `dbt` `DuckDB` `AWS Glue`
+- **Languages** — `Python` `SQL / T-SQL` `TypeScript` `Rust` `Go` `JavaScript` `Dart / Flutter` `Swift` `PHP` `Shell` `HCL`
+- **Databases & messaging** — `PostgreSQL` `SQL Server` `SQLite` `MongoDB` `Redis` `Supabase` `Kafka`
+- **ML & modeling** — `LightGBM` `XGBoost` `CatBoost` `scikit-learn` `Prophet` `Optuna` `SHAP` `PyTorch` `neural nets (MLP)` `blending / stacking` `Hugging Face`
+- **MLOps** — `MLflow tracking & registry (champion/challenger)` `Databricks Asset Bundles` `CI/CD`
+- **BI** — `Power BI` `DAX` `AI/BI dashboards` `Genie`
 - **Creative & visual** — `Remotion` `HyperFrames` `GSAP` `Three.js`
 
 ## Featured projects
