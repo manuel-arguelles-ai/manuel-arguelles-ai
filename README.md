@@ -13,12 +13,12 @@
 
 | Project | What it shows |
 |---|---|
-| [**retail-demand-forecasting-lakehouse**](https://github.com/manuel-arguelles-ai/retail-demand-forecasting-lakehouse) | Time-series forecasting on Azure Databricks: rolling-origin model ladder, intervals, MLOps; MASE 0.745 vs 0.986 for the naive baseline. |
-| [**wind-farm-lakehouse-databricks**](https://github.com/manuel-arguelles-ai/wind-farm-lakehouse-databricks) | Medallion lakehouse with GenAI PDF extraction (26/26 vs ground truth) and a 24 h forecast 54 % better than persistence. |
-| [**gestion-bancaria-documental**](https://github.com/manuel-arguelles-ai/gestion-bancaria-documental) | Agentic workflow: OCR/vision extraction, pgvector RAG, deterministic reconciliation, human approval and evals. |
-| [**vende-ia-demo**](https://github.com/manuel-arguelles-ai/vende-ia-demo) | Multi-tenant WhatsApp sales agent: order parsing, lead scoring, human handoff; 689 tests. |
+| [**enrutador-contenido**](https://github.com/manuel-arguelles-ai/enrutador-contenido) | Portable content router: hybrid BM25 + multilingual E5 + RRF search, with an auditable auto-confirm / human-review policy. |
+| [**vende-ia-demo**](https://github.com/manuel-arguelles-ai/vende-ia-demo) | Multi-tenant WhatsApp sales agent: order parsing, lead scoring and human handoff; 689 tests. |
 | [**fmcg-medallion-lakehouse-databricks**](https://github.com/manuel-arguelles-ai/fmcg-medallion-lakehouse-databricks) | Bronze→Silver→Gold on Unity Catalog with Asset Bundles, AI/BI dashboard and Genie; 164 tests. |
 | [**repolight**](https://github.com/manuel-arguelles-ai/repolight) | Local, read-only code explorer with guided tours and an assistant that cites its sources. |
+| [**nix-voice-system**](https://github.com/manuel-arguelles-ai/nix-voice-system) | Call a phone number and talk to an AI assistant (Twilio, AssemblyAI, Groq, ElevenLabs); pause measured at ~1.7 s with dual recordings. |
+| [**clonar-tu-voz-local**](https://github.com/manuel-arguelles-ai/clonar-tu-voz-local) | Clone your own voice 100% locally with Qwen3-TTS on macOS, Windows and Linux: no servers, no API keys. |
 
 ## How I work
 
@@ -28,7 +28,10 @@
 
 ## More
 
-[`enrutador-contenido`](https://github.com/manuel-arguelles-ai/enrutador-contenido) (hybrid BM25 + E5 + RRF search) ·
+Data & agents, measured against a known truth:
+[`retail-demand-forecasting-lakehouse`](https://github.com/manuel-arguelles-ai/retail-demand-forecasting-lakehouse) (forecasting, MASE 0.745 vs 0.986 naive) ·
+[`wind-farm-lakehouse-databricks`](https://github.com/manuel-arguelles-ai/wind-farm-lakehouse-databricks) (GenAI PDF extraction 26/26) ·
+[`gestion-bancaria-documental`](https://github.com/manuel-arguelles-ai/gestion-bancaria-documental) (agentic reconciliation with human approval) ·
+[`cotizador-compras-agentico`](https://github.com/manuel-arguelles-ai/cotizador-compras-agentico) (exact optimizer + human approval) ·
 [`langgraph-hitl-demo`](https://github.com/manuel-arguelles-ai/langgraph-hitl-demo) ·
-[`clonar-tu-voz-local`](https://github.com/manuel-arguelles-ai/clonar-tu-voz-local) ·
 [`data-challenges-hub-public`](https://github.com/manuel-arguelles-ai/data-challenges-hub-public)
