@@ -41,6 +41,7 @@
 **Agents & AI engineering**
 [`gestion-bancaria-documental`](https://github.com/manuel-arguelles-ai/gestion-bancaria-documental) (agentic reconciliation with human approval) ·
 [`cotizador-compras-agentico`](https://github.com/manuel-arguelles-ai/cotizador-compras-agentico) (exact optimizer + human approval) ·
+[`agent-governance-lab`](https://github.com/manuel-arguelles-ai/agent-governance-lab) (Go orchestrator, signed HITL, offline sandbox) ·
 [`langgraph-hitl-demo`](https://github.com/manuel-arguelles-ai/langgraph-hitl-demo) ·
 [`archflow-public`](https://github.com/manuel-arguelles-ai/archflow-public) (diagrams-as-code, Rust/WASM lint engine)
 
